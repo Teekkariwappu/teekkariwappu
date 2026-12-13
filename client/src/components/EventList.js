@@ -131,6 +131,12 @@ class EventList extends Component {
                 </p>
               </Col>
             </Row>
+            <h3 className="text-center my-3">{t('purpose-heading')}</h3>
+            <Row>
+              <Col sm={12} className="ohje-container">
+                <p>{t('purpose-text')}</p>
+              </Col>
+            </Row>
             <h3 className="text-center my-3">{t('problematic-situations-header')}</h3>
             <Row>
               <Col sm={12} className="harassment-form-container">
